@@ -42,11 +42,6 @@ I serve as a peer reviewer for journals including **TNNLS**, **PR**,  **KBS**, *
   **Knowledge-Based Systems**, Volume 309, Article 112828 (2025). [Paper](https://doi.org/10.1016/j.knosys.2024.112828) · [Code](https://github.com/sonnet-r/DTSFormer)<br>
   [![Citations](https://img.shields.io/badge/Citations-49-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1PY8X28AAAAJ&citation_for_view=1PY8X28AAAAJ:d1gkVwhDpl0C) ![CAS Zone 1 TOP](https://img.shields.io/badge/CAS-Zone%201%20TOP-B31B1B) ![JCR Q1](https://img.shields.io/badge/JCR-Q1-0A7B83) ![CCF C](https://img.shields.io/badge/CCF-C-D49A23)
 
-## 🔗 Academic Profiles
-
-- [Google Scholar](https://scholar.google.com/citations?user=1PY8X28AAAAJ&hl=en)
-- [ORCID: 0009-0007-9521-3701](https://orcid.org/0009-0007-9521-3701)
-
 ## 🎮 Gaming
 
 <div align="center">
