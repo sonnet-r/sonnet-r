@@ -2,7 +2,7 @@
 
 # Hi, I'm sonnet-r 👋
 
-Researching **time series analysis**, **complex networks**, and **UAV vision-language navigation**.
+Researching **time series analysis**, **complex networks**.
 
 [![Google Scholar Metrics](https://img.shields.io/badge/Google%20Scholar-Citations%2077%20%7C%20h--index%204%20%7C%20i10--index%203-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=1PY8X28AAAAJ&hl=en)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0007--9521--3701-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0007-9521-3701)
@@ -26,7 +26,6 @@ Researching **time series analysis**, **complex networks**, and **UAV vision-lan
 | :-- | :-- |
 | 📈 **Time Series Analysis** | Time-series decomposition, time-frequency analysis, multivariate spatio-temporal modeling, and temporally aligned multimodal information |
 | 🌐 **Complex Networks** | Pairwise and higher-order relation discovery from binary and continuous-valued time-series observations |
-| 🚁 **UAV Vision-Language Navigation** | Long-horizon reasoning, spatial grounding, and robust navigation in 3D environments |
 
 ## 📝 Peer Review Service
 
