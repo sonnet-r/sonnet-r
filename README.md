@@ -29,7 +29,7 @@ Researching **time series analysis**, **complex networks**.
 
 ## 📝 Peer Review Service
 
-I serve as a peer reviewer for journals including **TNNLS**, **PR**,  **KBS**, **AEI** etc.
+I serve as a peer reviewer for journals including **TNNLS**, **PR**, **AEI**, **NN**, **KBS** etc.
 
 ## 📚 Selected Publications
 
